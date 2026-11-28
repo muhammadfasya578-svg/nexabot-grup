@@ -1,0 +1,6 @@
+[submodule "nexabot"]
+	path = nexabot
+	url = https://github.com/muhammadfasya578-svg/nexabot.git
+[submodule "wa-engine"]
+	path = wa-engine
+	url = https://github.com/muhammadfasya578-svg/wa-engine.git
